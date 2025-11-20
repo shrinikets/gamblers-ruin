@@ -1,0 +1,26 @@
+{
+    "id": "07F0123B",
+    "path": "~/GitHub/gamblers-ruin/app.R",
+    "project_path": "app.R",
+    "type": "r_source",
+    "hash": "2480241613",
+    "contents": "",
+    "dirty": false,
+    "created": 1763607241864.0,
+    "source_on_save": false,
+    "relative_order": 1,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "471,34",
+        "scrollLine": "443"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1763607268,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1763607268229,
+    "read_only": false,
+    "read_only_alternatives": []
+}
