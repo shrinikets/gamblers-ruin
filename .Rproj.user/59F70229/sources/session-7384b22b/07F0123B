@@ -3,7 +3,7 @@
     "path": "~/GitHub/gamblers-ruin/app.R",
     "project_path": "app.R",
     "type": "r_source",
-    "hash": "2480241613",
+    "hash": "0",
     "contents": "",
     "dirty": false,
     "created": 1763607241864.0,
@@ -12,8 +12,8 @@
     "properties": {
         "source_window_id": "",
         "Source": "Source",
-        "cursorPosition": "471,34",
-        "scrollLine": "443"
+        "cursorPosition": "353,29",
+        "scrollLine": "332"
     },
     "folds": "",
     "lastKnownWriteTime": 1763607268,
